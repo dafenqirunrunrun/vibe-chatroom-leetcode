@@ -9,7 +9,7 @@
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 [![Live Demo](https://img.shields.io/badge/Demo-Live-brightgreen.svg)](http://localhost:8000)
-[![GitHub stars](https://img.shields.io/github/stars/your-username/chatroom.svg?style=social&label=Star)](https://github.com/your-username/chatroom)
+[![GitHub stars](https://img.shields.io/github/stars/dafenqirunrunrun/vibe-chatroom-leetcode.svg?style=social&label=Star)](https://github.com/dafenqirunrunrun/vibe-chatroom-leetcode)
 
 **一个功能丰富的实时聊天室应用，集成了 AI 面试助手功能**
 
@@ -70,7 +70,7 @@
 
 1. **克隆项目**
 ```bash
-git clone https://github.com/your-username/chatroom.git
+git clone https://github.com/dafenqirunrunrun/vibe-chatroom-leetcode.git
 cd chatroom
 ```
 
@@ -217,8 +217,8 @@ async def get_daily_problem(self):
 
 ## 📞 联系方式
 
-- **GitHub**: [@your-username](https://github.com/your-username)
-- **邮箱**: your-email@example.com
+- **GitHub**: [@dafenqirunrunrun](https://github.com/dafenqirunrunrun)
+- **邮箱**: 1900992006@qq.com
 
 ---
 
@@ -226,6 +226,6 @@ async def get_daily_problem(self):
 
 **⭐ 如果这个项目对你有帮助，请给个 Star！**
 
-Made with ❤️ by [Your Name]
+Made with ❤️ by [dafenqirunrunrun](https://github.com/dafenqirunrunrun)
 
 </div>
